@@ -54,7 +54,7 @@ if (hd) {
   addEventListener("scroll", ombre, {passive: true}); ombre();
 }
 if (!calme && "IntersectionObserver" in window) {
-  const els = document.querySelectorAll("main .band .label, main .band h2, main .band .lead, .step, .card, .box, .gold, .num, .path, .faq, .item, .pane, .mark, .split > div, .photo-band figure");
+  const els = document.querySelectorAll("main .band .label, main .band h2, main .band .lead, .step, .card, .box, .gold, .num, .path, .faq, .item, .pane, .mark, .split > div, .photo-band figure, .ph");
   const compte = b => {
     const m = b.textContent.match(/^(\d+)(.*)$/s);
     if (!m || +m[1] === 0) return;
