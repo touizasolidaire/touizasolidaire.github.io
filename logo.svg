@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 72" width="840" height="216">
+  <title>Touiza Solidaire</title>
+  <g transform="translate(4 4)">
+    <g fill="none" stroke="#a32a24" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M23 15 32 6 41 15M49 23 58 32 49 41M41 49 32 58 23 49M15 41 6 32 15 23"/>
+    </g>
+    <path d="M32 22 42 32 32 42 22 32Z" fill="#a32a24"/>
+  </g>
+  <text x="80" y="40" font-family="Public Sans, Segoe UI, Arial, sans-serif" font-weight="800" font-size="34" letter-spacing="-0.5" fill="#1c1b1a">Touiza</text>
+  <text x="81" y="62" font-family="Public Sans, Segoe UI, Arial, sans-serif" font-weight="600" font-size="17" fill="#a32a24">Solidaire</text>
+</svg>
