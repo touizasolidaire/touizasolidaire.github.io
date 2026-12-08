@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="512" height="512">
+  <title>Touiza Solidaire</title>
+  <rect width="64" height="64" fill="#ffffff"/>
+  <g fill="none" stroke="#a32a24" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M23 15 32 6 41 15M49 23 58 32 49 41M41 49 32 58 23 49M15 41 6 32 15 23"/>
+  </g>
+  <path d="M32 22 42 32 32 42 22 32Z" fill="#a32a24"/>
+</svg>
