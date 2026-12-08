@@ -195,4 +195,34 @@ footer a:hover{color:#fff;text-decoration:underline}
 .legal p{margin-top:6px}
 @media(max-width:860px){footer .wrap{grid-template-columns:1fr 1fr}}
 @media(max-width:520px){footer .wrap{grid-template-columns:1fr}}
+/* animations */
+header{transition:box-shadow .25s}
+header.scrolled{box-shadow:0 1px 0 var(--line),0 6px 18px rgba(0,0,0,.07)}
+.anim .reveal{opacity:0;transform:translateY(22px);transition:opacity .7s cubic-bezier(.2,.7,.2,1),transform .7s cubic-bezier(.2,.7,.2,1)}
+.anim .reveal.in{opacity:1;transform:none}
+.step,.card,.item,.box{transition:opacity .7s cubic-bezier(.2,.7,.2,1),transform .35s cubic-bezier(.2,.7,.2,1),box-shadow .25s,border-color .25s}
+a.card:hover,.step:hover,.item:hover{transform:translateY(-4px);box-shadow:0 12px 28px rgba(0,0,0,.09)}
+.card .ico,.step .ico,.path .ico{transition:transform .35s cubic-bezier(.2,.7,.2,1)}
+a.card:hover .ico,.step:hover .ico,.path:hover .ico{transform:scale(1.1) rotate(-4deg)}
+.path{transition:box-shadow .25s,transform .35s cubic-bezier(.2,.7,.2,1)}
+.path:hover{transform:translateY(-4px)}
+.go,.card .go{transition:letter-spacing .25s}
+a:hover .go{letter-spacing:.02em}
+.btn{transition:background .15s,color .15s,border-color .15s,transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 6px 16px rgba(0,0,0,.14)}
+.btn:active{transform:none;box-shadow:none}
+.btn[aria-disabled=true]:hover{transform:none;box-shadow:none}
+.hero.photo{overflow:hidden;background:#3a2a22}
+.hero.photo::after{content:"";position:absolute;inset:0;background:url(img/accueil.jpg) center/cover no-repeat;animation:zoom 18s ease-out both;z-index:0}
+.hero.photo::before{z-index:1}
+.hero.photo .wrap{z-index:2}
+@keyframes zoom{from{transform:scale(1.12)}to{transform:scale(1)}}
+.hero .wrap>div>*{animation:monte .8s cubic-bezier(.2,.7,.2,1) both}
+.hero .wrap>div>*:nth-child(2){animation-delay:.1s}
+.hero .wrap>div>*:nth-child(3){animation-delay:.2s}
+.hero .wrap>div>*:nth-child(4){animation-delay:.3s}
+.hero .wrap>div>*:nth-child(5){animation-delay:.4s}
+@keyframes monte{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+.hero .box{animation:monte .8s .35s cubic-bezier(.2,.7,.2,1) both}
+.faq details p{animation:monte .35s ease-out}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}.big-mark{transform:none!important}}
