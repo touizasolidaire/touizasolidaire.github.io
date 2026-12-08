@@ -115,6 +115,7 @@ footer{border-top:1px solid var(--line);padding:32px 0 48px;color:var(--soft);fo
 :focus-visible{outline:3px solid #f0b429;outline-offset:3px}
 @media print{header,.hero,.mod,.quiz,footer,.noprint{display:none!important}body{background:#fff}.cert-wrap{padding:0}.cert{border-width:2px;margin:0}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+.vid{margin:40px 0 0}.vid video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#141110;border-radius:18px}.vid figcaption{margin-top:12px;color:var(--soft);font-size:15px}.vid figcaption b{color:var(--ink)}
 </style>
 </head>
 <body>
@@ -142,6 +143,13 @@ footer{border-top:1px solid var(--line);padding:32px 0 48px;color:var(--soft);fo
 </section>
 
 <div class="wrap">
+  <figure class="vid">
+    <video controls playsinline preload="metadata" poster="video/formation-hygiene.jpg" width="1920" height="1080">
+      <source src="video/formation-hygiene.mp4" type="video/mp4">
+      Votre navigateur ne lit pas la vidéo : <a href="video/formation-hygiene.mp4">la télécharger</a>.
+    </video>
+    <figcaption><b>Commencez par la vidéo (3 min).</b> Les 4 réflexes en images, sous-titrée. Les modules ci-dessous détaillent chaque point, puis le quiz valide la formation.</figcaption>
+  </figure>
   <ol class="toc" id="toc">
     <li><a href="#m1">Pourquoi c'est sérieux</a></li>
     <li><a href="#m2">Mains et tenue</a></li>
