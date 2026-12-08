@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="fr">
 <head>
 <meta charset="utf-8">
@@ -12,7 +12,7 @@
 <style>
 @font-face{font-family:Archivo;font-style:normal;font-weight:400 900;font-stretch:62% 125%;font-display:swap;src:url(fonts/archivo-latin-ext.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
 @font-face{font-family:Archivo;font-style:normal;font-weight:400 900;font-stretch:62% 125%;font-display:swap;src:url(fonts/archivo-latin.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
-:root{color-scheme:light dark;--bg:light-dark(#f6f2ec,#121010);--ink:light-dark(#171311,#f3eee8);--soft:light-dark(#5a524c,#b8afa7);--line:light-dark(#ddd5cb,#2f2a27);--card:light-dark(#fffdfa,#1b1816);--red:#a32a24;--redt:light-dark(#a32a24,#ef7a71);--ok:light-dark(#1f6b3a,#6fcf8f);--okbg:light-dark(#e3f2e7,#14301d);--kobg:light-dark(#f8e1de,#3a1714);--black:#141110}
+:root{color-scheme:light;--bg:light-dark(#fbf8f4,#121010);--ink:light-dark(#171311,#f3eee8);--soft:light-dark(#5a524c,#b8afa7);--line:light-dark(#ddd5cb,#2f2a27);--card:light-dark(#fffdfa,#1b1816);--red:#b0302a;--redt:light-dark(#b0302a,#ef7a71);--ok:light-dark(#1f6b3a,#6fcf8f);--okbg:light-dark(#e3f2e7,#14301d);--kobg:light-dark(#f8e1de,#3a1714);--black:#141110}
 *{box-sizing:border-box;min-width:0}
 [hidden]{display:none!important}
 html{scroll-padding-top:90px;scroll-behavior:smooth}
@@ -20,24 +20,24 @@ body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Archivo,syste
 h1,h2,h3{margin:0;line-height:1;text-wrap:balance}
 p{margin:0}
 a{color:inherit}
-.disp{font-stretch:68%;font-weight:850;text-transform:uppercase}
+.disp{font-weight:800;letter-spacing:-.025em}
 .wrap{max-width:860px;margin:0 auto;padding:0 max(5vw,16px)}
 header{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--line)}
 .bar{display:flex;align-items:center;gap:16px;padding:12px max(5vw,16px);max-width:1100px;margin:0 auto}
 .logo{display:flex;align-items:center;gap:10px;text-decoration:none}
 .logo svg{width:34px;height:34px;color:var(--redt)}
-.logo b{display:block;font-size:19px;font-weight:850;font-stretch:80%;text-transform:uppercase;line-height:1}
+.logo b{display:block;font-size:19px;font-weight:800;line-height:1;letter-spacing:-.01em}
 .logo i{display:block;font-style:normal;font-size:12px;font-weight:600;color:var(--soft)}
 .bar .back{margin-left:auto;font-weight:700;font-size:15px;text-decoration:none}
 .bar .back:hover{text-decoration:underline}
 .prog{height:5px;background:var(--line)}
 .prog i{display:block;height:100%;width:0;background:var(--red);transition:width .4s}
-.hero{background:var(--black);color:#fff;padding:clamp(56px,9vw,110px) 0 clamp(48px,7vw,80px)}
-.hero .k{color:#ff8f85;font-weight:700;font-size:15px}
+.hero{background:#f5eee6;color:var(--ink);padding:clamp(56px,9vw,110px) 0 clamp(48px,7vw,80px)}
+.hero .k{color:var(--red);font-weight:700;font-size:15px}
 .hero h1{font-size:clamp(46px,8vw,96px);margin-top:14px}
-.hero p{color:#d9d0c8;margin-top:20px;max-width:56ch;font-size:clamp(17px,1.6vw,20px)}
+.hero p{color:var(--soft);margin-top:20px;max-width:56ch;font-size:clamp(17px,1.6vw,20px)}
 .facts{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
-.facts span{border:1px solid #4a3f3a;border-radius:999px;padding:6px 14px;font-size:14px;font-weight:600}
+.facts span{background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:14px;font-weight:600}
 .toc{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px;margin:40px 0 0;padding:0;list-style:none;counter-reset:m}
 .toc a{display:flex;gap:12px;align-items:center;padding:14px 16px;background:var(--card);border:1px solid var(--line);border-radius:14px;text-decoration:none;font-weight:700;font-size:15px}
 .toc a::before{counter-increment:m;content:counter(m);display:grid;place-items:center;flex:none;width:30px;height:30px;border-radius:50%;background:var(--line);font-size:14px}
