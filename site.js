@@ -6,7 +6,9 @@ const CONFIG = {
   whatsapp: "",     // lien d'invitation du canal WhatsApp
   email: "contact@touizasolidaire.fr", // adresse e-mail de l'association
   tel: "",          // numéro de téléphone
-  instagram: "",    // lien du compte Instagram
+  instagram: "https://www.instagram.com/touiza_solidaire/", // lien du compte Instagram
+  tiktok: "https://www.tiktok.com/@touizasolidaire",
+  youtube: "https://www.youtube.com/@TouizaSolidaire",
   whatsappVente: "", // numéro WhatsApp pour les achats, sans + ni espaces : 33612345678
   leboncoin: "",    // lien de la page Leboncoin de l'association
   rna: "en cours d'attribution",
@@ -34,7 +36,9 @@ if (wa) {
 const co = [];
 if (CONFIG.email) co.push(`<a href="mailto:${esc(CONFIG.email)}">${esc(CONFIG.email)}</a>`);
 if (CONFIG.tel) co.push(`<a href="tel:${esc(CONFIG.tel.replace(/\s/g, ""))}">${esc(CONFIG.tel)}</a>`);
-if (CONFIG.instagram) co.push(`<a href="${esc(CONFIG.instagram)}">Instagram</a>`);
+if (CONFIG.instagram) co.push(`<a href="${esc(CONFIG.instagram)}" rel="me">Instagram</a>`);
+if (CONFIG.tiktok) co.push(`<a href="${esc(CONFIG.tiktok)}" rel="me">TikTok</a>`);
+if (CONFIG.youtube) co.push(`<a href="${esc(CONFIG.youtube)}" rel="me">YouTube</a>`);
 document.querySelectorAll("#coord, .coord").forEach(el => el.innerHTML = co.length ? co.join("") : "<span>Coordonnées disponibles prochainement.</span>");
 document.querySelectorAll("[data-mail]").forEach(a => { if (CONFIG.email) a.href = `mailto:${CONFIG.email}?subject=${encodeURIComponent(a.dataset.mail)}`; });
 const legal = $("#legal");
