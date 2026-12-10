@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg">
 <!-- Icônes Touiza : trait fin, couleur héritée (currentColor). viewBox 64. -->
 
-<symbol id="logo" viewBox="0 0 64 64"><path d="M23 15 32 6 41 15M49 23 58 32 49 41M41 49 32 58 23 49M15 41 6 32 15 23" fill="none" stroke="#b0302a" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><path d="M32 22 42 32 32 42 22 32Z" fill="#b0302a"/></symbol>
+<symbol id="logo" viewBox="0 0 64 64"><path d="M23 15 32 6 41 15M49 23 58 32 49 41M41 49 32 58 23 49M15 41 6 32 15 23" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><path d="M32 22 42 32 32 42 22 32Z" fill="currentColor"/></symbol>
 
 <symbol id="shop" viewBox="0 0 64 64"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" d="M12 28h40v26H12z"/><path fill="none" d="M9 18h46l-3 10H12z"/><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M9 18h46l-3 10H12zM9 18l4-8h38l4 8M22 18l-2 10M32 18v10M42 18l2 10"/><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" d="M20 38h10v16H20z"/><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" d="M36 38h10v8H36z"/></symbol>
 
