@@ -7,7 +7,7 @@
 <meta name="description" content="Aide alimentaire gratuite à Vaulx-en-Velin : nous redistribuons les invendus des commerces aux familles. Enlèvement gratuit d'électroménager, dons déductibles.">
 <meta name="claude:search" content="Site d'une association d'aide alimentaire anti-gaspillage et de réemploi d'électroménager à Vaulx-en-Velin. Accueil à deux chemins (recevoir de l'aide, aider), schéma du parcours en pictos, étapes numérotées, règle d'or, objets à vendre, simulateur de don, FAQ. Style de la vidéo de formation : crème, traits noirs, rouge brique, pictos plats, titres étroits en majuscules.">
 <meta name="robots" content="index, follow, max-image-preview:large">
-<meta name="theme-color" content="#f6f2ec">
+<meta name="theme-color" content="#ffffff">
 <meta name="author" content="Touiza Solidaire">
 <meta name="geo.region" content="FR-69">
 <meta name="geo.placename" content="Vaulx-en-Velin">
@@ -26,7 +26,7 @@
 <link rel="apple-touch-icon" href="/logo-symbole.png">
 <link rel="manifest" href="/site.webmanifest">
 <link rel="preload" as="font" type="font/woff2" href="fonts/archivo-latin.woff2" crossorigin>
-<link rel="stylesheet" href="site.css?v=6">
+<link rel="stylesheet" href="site.css?v=9">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
 {"@type":"NGO","@id":"https://touizasolidaire.fr/#asso","name":"Touiza Solidaire","alternateName":"Association Touiza Solidaire","url":"https://touizasolidaire.fr/","sameAs":["https://www.instagram.com/touiza_solidaire/","https://www.tiktok.com/@touizasolidaire","https://www.youtube.com/@TouizaSolidaire"],"logo":"https://touizasolidaire.fr/logo.png","email":"contact@touizasolidaire.fr","description":"Association loi 1901 d'aide alimentaire anti-gaspillage et de réemploi à Vaulx-en-Velin. Collecte d'invendus alimentaires redistribués gratuitement aux familles en difficulté, revente solidaire d'électroménager et d'objets donnés.","address":{"@type":"PostalAddress","addressLocality":"Vaulx-en-Velin","postalCode":"69120","addressRegion":"Auvergne-Rhône-Alpes","addressCountry":"FR"},"areaServed":[{"@type":"City","name":"Vaulx-en-Velin"},{"@type":"AdministrativeArea","name":"Métropole de Lyon"}],"knowsAbout":["aide alimentaire","lutte contre le gaspillage alimentaire","réemploi","enlèvement gratuit d'électroménager","bénévolat"]},
@@ -41,10 +41,10 @@
 ]}]}
 </script>
 </head>
-<body>
+<body class="home">
 <header>
   <div class="bar">
-    <a class="logo" href="/" aria-label="Touiza Solidaire, accueil"><svg aria-hidden="true"><use href="icons.svg?v=5#logo"/></svg><span><b>Touiza</b><i>Solidaire</i></span></a>
+    <a class="logo" href="/" aria-label="Touiza Solidaire, accueil"><svg aria-hidden="true"><use href="icons.svg?v=6#logo"/></svg><span><b>Touiza</b><i>Solidaire</i></span></a>
     <nav id="nav" aria-label="Navigation principale">
       <a href="#aide">Recevoir de l'aide</a>
       <a href="enlevement-electromenager-gratuit.html">Donner un objet</a>
@@ -59,31 +59,45 @@
 </header>
 
 <main>
-<section class="hero photo">
+<section class="nameplate" aria-label="Touiza Solidaire, le journal de l'association">
   <div class="wrap">
-    <div>
-      <span class="label">Association loi 1901 · Vaulx-en-Velin</span>
-      <h1>Aide alimentaire gratuite à Vaulx-en-Velin<span class="slogan">Rien ne se perd. Tout se partage.</span></h1>
-      <p class="lead">Nous récupérons les invendus encore bons des commerces et les redistribuons gratuitement aux familles du quartier. La revente solidaire de l'électroménager qu'on nous donne finance toute l'action.</p>
-      <div class="acts"><a class="btn red" href="#aide">Recevoir de l'aide</a><a class="btn out" href="#agir">Je veux aider</a></div>
-    </div>
+    <div class="folio"><span id="today">Vaulx-en-Velin</span><span>Le journal d'une association de quartier</span><span>Prix : gratuit</span></div>
+    <p class="wordmark"><svg aria-hidden="true" viewBox="0 0 64 64"><use href="icons.svg?v=6#logo"/></svg>Touiza Solidaire</p>
+    <p class="devise">Rien ne se perd. Tout se partage.</p>
   </div>
 </section>
 
-<div class="paths">
-  <a class="path help" href="#aide"><svg class="ico" aria-hidden="true"><use href="icons.svg?v=5#basket"/></svg><div><h2>J'ai besoin d'aide</h2><p>Fruits, légumes, pain, laitages, épicerie : gratuitement, sans condition, sans avoir à se justifier.</p><span class="go">Comment ça marche →</span></div></a>
-  <a class="path" href="#agir"><svg class="ico" aria-hidden="true"><use href="icons.svg?v=5#hands"/></svg><div><h2>Je veux aider</h2><p>Un don, quelques heures de bénévolat, un frigo dont vous ne vous servez plus, les invendus de votre commerce.</p><span class="go">Choisir comment →</span></div></a>
-</div>
+<section class="une">
+  <div class="wrap une-grid">
+    <div class="une-text">
+      <span class="label">À la une, Vaulx-en-Velin</span>
+      <h1>Aide alimentaire gratuite à Vaulx-en-Velin</h1>
+      <p class="chapo">Nous récupérons les invendus encore bons des commerces et les redistribuons gratuitement aux familles du quartier. La revente solidaire de l'électroménager qu'on nous donne finance toute l'action.</p>
+      <div class="acts"><a class="btn red" href="#aide">Recevoir de l'aide</a><a class="btn" href="#agir">Je veux aider</a></div>
+    </div>
+    <figure class="figure">
+      <img src="img/accueil.jpg" alt="Carottes, poireaux et betteraves frais sur un étal" width="1400" height="933" decoding="async" fetchpriority="high">
+      <figcaption><b>Du frais, pas du reste.</b> Fruits et légumes encore bons, sauvés du gaspillage avant d'être distribués. Photo d'illustration.</figcaption>
+    </figure>
+    <div class="breves">
+      <h2 class="breves-t">En bref</h2>
+      <a class="breve" href="#aide"><h3>J'ai besoin d'aide</h3><p>Fruits, légumes, pain, laitages, épicerie : gratuitement, sans condition, sans avoir à se justifier.</p><span class="go">Comment ça marche →</span></a>
+      <a class="breve" href="#agir"><h3>Je veux aider</h3><p>Un don, quelques heures de bénévolat, un frigo dont vous ne vous servez plus, les invendus de votre commerce.</p><span class="go">Choisir comment →</span></a>
+      <a class="breve" href="enlevement-electromenager-gratuit.html"><h3>Votre frigo peut nourrir le quartier</h3><p>Électroménager en état de marche enlevé gratuitement chez vous le week-end, revendu à prix solidaire.</p><span class="go">Demander un enlèvement →</span></a>
+      <a class="breve" href="formation.html"><h3>Bénévoles : la formation en ligne</h3><p>20 vidéos d'une minute et un quiz après chacune, pour bien démarrer.</p><span class="go">Commencer →</span></a>
+    </div>
+  </div>
+</section>
 
 <section class="band" id="parcours">
   <div class="wrap">
     <span class="label">Notre action</span>
     <h2>Du commerce à la famille, en moins de 24 heures</h2>
     <div class="steps">
-      <div class="step"><div class="n">1</div><svg class="ico" aria-hidden="true"><use href="icons.svg?v=5#shop"/></svg><h3>Le signalement</h3><p>Les commerces proposent leurs invendus encore consommables, via les plateformes anti-gaspillage ou directement à l'association.</p></div>
-      <div class="step"><div class="n">2</div><svg class="ico" aria-hidden="true"><use href="icons.svg?v=5#cool"/></svg><h3>La collecte</h3><p>Nos bénévoles passent le jour même, avec glacières et caisses réfrigérées. Le frais ne quitte jamais le froid.</p></div>
-      <div class="step"><div class="n">3</div><svg class="ico" aria-hidden="true"><use href="icons.svg?v=5#check"/></svg><h3>Le contrôle</h3><p>Dates, températures, emballages : tout est vérifié et consigné dans nos registres. Au moindre doute, on ne distribue pas.</p></div>
-      <div class="step"><div class="n">4</div><svg class="ico" aria-hidden="true"><use href="icons.svg?v=5#family"/></svg><h3>La distribution</h3><p>Les familles inscrites reçoivent leur panier gratuitement, lors d'un créneau fixe, sans avoir à se justifier.</p></div>
+      <div class="step"><div class="n">1</div><svg class="ico" aria-hidden="true"><use href="icons.svg?v=6#shop"/></svg><h3>Le signalement</h3><p>Les commerces proposent leurs invendus encore consommables, via les plateformes anti-gaspillage ou directement à l'association.</p></div>
+      <div class="step"><div class="n">2</div><svg class="ico" aria-hidden="true"><use href="icons.svg?v=6#cool"/></svg><h3>La collecte</h3><p>Nos bénévoles passent le jour même, avec glacières et caisses réfrigérées. Le frais ne quitte jamais le froid.</p></div>
+      <div class="step"><div class="n">3</div><svg class="ico" aria-hidden="true"><use href="icons.svg?v=6#check"/></svg><h3>Le contrôle</h3><p>Dates, températures, emballages : tout est vérifié et consigné dans nos registres. Au moindre doute, on ne distribue pas.</p></div>
+      <div class="step"><div class="n">4</div><svg class="ico" aria-hidden="true"><use href="icons.svg?v=6#family"/></svg><h3>La distribution</h3><p>Les familles inscrites reçoivent leur panier gratuitement, lors d'un créneau fixe, sans avoir à se justifier.</p></div>
     </div>
   </div>
 </section>
@@ -105,7 +119,7 @@
       <div>
         <img class="ph" src="img/caisse-legumes.jpg" alt="Un homme souriant tient une caisse de fruits et légumes frais" width="1400" height="934" loading="lazy" decoding="async">
         <div class="box" style="margin-top:16px"><h3>Comment s'inscrire ?</h3><p class="lead" style="font-size:17px;margin-top:10px">Lors du premier passage, en quelques minutes. Les travailleurs sociaux et les centres sociaux peuvent aussi vous orienter vers nous. Les créneaux de distribution seront publiés ici dès l'ouverture.</p></div>
-        <div class="gold" style="margin-top:16px"><svg class="logo-m" aria-hidden="true"><use href="icons.svg?v=5#logo"/></svg><div><small>La règle d'or</small><p>Dans le doute, on ne distribue pas. Jamais.</p></div></div>
+        <div class="gold" style="margin-top:16px"><svg class="logo-m" aria-hidden="true"><use href="icons.svg?v=6#logo"/></svg><div><small>La règle d'or</small><p>Dans le doute, on ne distribue pas. Jamais.</p></div></div>
       </div>
     </div>
   </div>
@@ -162,17 +176,17 @@
     <h2>La confiance, ça se prouve</h2>
     <p class="lead">Une association qui touche à l'alimentation et à l'argent des donateurs se doit d'être irréprochable. Voici nos règles.</p>
     <div class="cards">
-      <div class="card"><svg class="ico" aria-hidden="true"><use href="icons.svg?v=5#snow"/></svg><h3>Sécurité alimentaire</h3><p>Chaîne du froid, relevés de température, traçabilité, référente formée à l'hygiène. <a href="formation.html">Notre formation</a>.</p></div>
-      <div class="card"><svg class="ico" aria-hidden="true"><use href="icons.svg?v=5#door"/></svg><h3>Accueil inconditionnel</h3><p>Aide ouverte à tous, sans distinction, dans le respect de chacun.</p></div>
-      <div class="card"><svg class="ico" aria-hidden="true"><use href="icons.svg?v=5#chart"/></svg><h3>Gestion désintéressée</h3><p>Association loi 1901 à but non lucratif. Chaque euro va à l'action.</p></div>
-      <div class="card"><svg class="ico" aria-hidden="true"><use href="icons.svg?v=5#doc"/></svg><h3>Transparence</h3><p>Comptes et bilan d'activité présentés chaque année en assemblée générale.</p></div>
+      <div class="card"><svg class="ico" aria-hidden="true"><use href="icons.svg?v=6#snow"/></svg><h3>Sécurité alimentaire</h3><p>Chaîne du froid, relevés de température, traçabilité, référente formée à l'hygiène. <a href="formation.html">Notre formation</a>.</p></div>
+      <div class="card"><svg class="ico" aria-hidden="true"><use href="icons.svg?v=6#door"/></svg><h3>Accueil inconditionnel</h3><p>Aide ouverte à tous, sans distinction, dans le respect de chacun.</p></div>
+      <div class="card"><svg class="ico" aria-hidden="true"><use href="icons.svg?v=6#chart"/></svg><h3>Gestion désintéressée</h3><p>Association loi 1901 à but non lucratif. Chaque euro va à l'action.</p></div>
+      <div class="card"><svg class="ico" aria-hidden="true"><use href="icons.svg?v=6#doc"/></svg><h3>Transparence</h3><p>Comptes et bilan d'activité présentés chaque année en assemblée générale.</p></div>
     </div>
   </div>
 </section>
 
 <section class="band name" id="nom" data-q>
   <div class="wrap">
-    <div class="mark"><svg class="big-mark" viewBox="0 0 64 64" role="img" aria-label="Le symbole de Touiza : quatre chevrons réunis autour d'un centre"><use href="icons.svg?v=5#logo"/></svg></div>
+    <div class="mark"><svg class="big-mark" viewBox="0 0 64 64" role="img" aria-label="Le symbole de Touiza : quatre chevrons réunis autour d'un centre"><use href="icons.svg?v=6#logo"/></svg></div>
     <div>
       <span class="label">Notre nom</span>
       <h2>Pourquoi Touiza ?</h2>
@@ -214,10 +228,10 @@
     <span class="label">S'engager</span>
     <h2>Rejoignez la touiza</h2>
     <div class="cards">
-      <a class="card" href="#don"><svg class="ico" aria-hidden="true"><use href="icons.svg?v=5#euro"/></svg><h3>Faire un don</h3><p>Carburant, assurance, matériel réfrigéré : chaque euro compte.</p><span class="go">Donner →</span></a>
-      <a class="card" href="devenir-benevole.html"><svg class="ico" aria-hidden="true"><use href="icons.svg?v=5#people"/></svg><h3>Devenir bénévole</h3><p>Collecte, tri, distribution ou enlèvements : quelques heures par semaine suffisent.</p><span class="go">Nous rejoindre →</span></a>
-      <a class="card" href="enlevement-electromenager-gratuit.html"><svg class="ico" aria-hidden="true"><use href="icons.svg?v=5#washer"/></svg><h3>Donner un objet</h3><p>Électroménager enlevé gratuitement le week-end, revendu au profit de l'aide alimentaire.</p><span class="go">Proposer un don →</span></a>
-      <a class="card" href="dons-invendus-commercants.html"><svg class="ico" aria-hidden="true"><use href="icons.svg?v=5#shop"/></svg><h3>Commerçants</h3><p>Vos invendus consommables peuvent nourrir des familles du quartier.</p><span class="go">Donner vos invendus →</span></a>
+      <a class="card" href="#don"><svg class="ico" aria-hidden="true"><use href="icons.svg?v=6#euro"/></svg><h3>Faire un don</h3><p>Carburant, assurance, matériel réfrigéré : chaque euro compte.</p><span class="go">Donner →</span></a>
+      <a class="card" href="devenir-benevole.html"><svg class="ico" aria-hidden="true"><use href="icons.svg?v=6#people"/></svg><h3>Devenir bénévole</h3><p>Collecte, tri, distribution ou enlèvements : quelques heures par semaine suffisent.</p><span class="go">Nous rejoindre →</span></a>
+      <a class="card" href="enlevement-electromenager-gratuit.html"><svg class="ico" aria-hidden="true"><use href="icons.svg?v=6#washer"/></svg><h3>Donner un objet</h3><p>Électroménager enlevé gratuitement le week-end, revendu au profit de l'aide alimentaire.</p><span class="go">Proposer un don →</span></a>
+      <a class="card" href="dons-invendus-commercants.html"><svg class="ico" aria-hidden="true"><use href="icons.svg?v=6#shop"/></svg><h3>Commerçants</h3><p>Vos invendus consommables peuvent nourrir des familles du quartier.</p><span class="go">Donner vos invendus →</span></a>
     </div>
   </div>
 </section>
@@ -250,7 +264,7 @@
 <footer>
   <div class="wrap">
     <div>
-      <a class="logo" href="/"><svg aria-hidden="true"><use href="icons.svg?v=5#logo"/></svg><span><b>Touiza</b><i>Solidaire</i></span></a>
+      <a class="logo" href="/"><svg aria-hidden="true"><use href="icons.svg?v=6#logo"/></svg><span><b>Touiza</b><i>Solidaire</i></span></a>
       <p style="margin-top:16px;max-width:44ch">Association loi 1901 d'aide alimentaire anti-gaspillage et de réemploi, à Vaulx-en-Velin (69120). Ouverte à tous, sans distinction.</p>
     </div>
     <div><h3>L'association</h3><ul><li><a href="/#parcours">Notre action</a></li><li><a href="/#engagements">Engagements</a></li><li><a href="/#nom">Pourquoi Touiza ?</a></li><li><a href="/#faq">Questions fréquentes</a></li></ul></div>
@@ -263,7 +277,7 @@
   </div>
 </footer>
 
-<script src="site.js?v=8"></script>
+<script src="site.js?v=10"></script>
 <script>
 {
 /* À VENDRE : une ligne par objet. Photo à mettre dans le dossier img/boutique/.
@@ -338,7 +352,7 @@ const card = o => {
     : link ? `<a class="btn red" href="${esc(link)}"${link.startsWith("http") ? ' target="_blank" rel="noopener"' : ""}>Je suis intéressé</a>`
     : `<span class="btn out" aria-disabled="true">Contact bientôt</span>`;
   return `<article class="item${o.vendu ? " sold" : ""}">
-    <div class="iph">${o.photo ? `<img src="${esc(o.photo)}" alt="${esc(o.nom)}" loading="lazy" decoding="async">` : `<svg aria-hidden="true"><use href="icons.svg?v=5#${ICON[o.categorie] || "tag"}"/></svg>`}${o.vendu ? `<span class="badge">Vendu</span>` : o.categorie ? `<span class="badge">${esc(o.categorie)}</span>` : ""}</div>
+    <div class="iph">${o.photo ? `<img src="${esc(o.photo)}" alt="${esc(o.nom)}" loading="lazy" decoding="async">` : `<svg aria-hidden="true"><use href="icons.svg?v=6#${ICON[o.categorie] || "tag"}"/></svg>`}${o.vendu ? `<span class="badge">Vendu</span>` : o.categorie ? `<span class="badge">${esc(o.categorie)}</span>` : ""}</div>
     <div class="ibd"><h3>${esc(o.nom)}</h3><span class="ipr">${eur(+o.prix || 0)}</span>${o.etat ? `<span class="imeta">${esc(o.etat)}</span>` : ""}<span class="gap"></span>${btn}</div>
   </article>`;
 };
