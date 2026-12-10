@@ -51,36 +51,30 @@ if (legal) legal.innerHTML = [
 const yr = $("#yr");
 if (yr) yr.textContent = new Date().getFullYear();
 
-/* animations : apparition au défilement, compteurs, ombre de l'en-tête */
-const calme = matchMedia("(prefers-reduced-motion: reduce)").matches;
-if (hd) {
-  const ombre = () => hd.classList.toggle("scrolled", scrollY > 8);
-  addEventListener("scroll", ombre, {passive: true}); ombre();
-}
-if (!calme && "IntersectionObserver" in window) {
-  const els = document.querySelectorAll("main .band .label, main .band h2, main .band .lead, .step, .card, .box, .gold, .num, .path, .faq, .item, .pane, .mark, .split > div, .photo-band figure, .ph");
+/* date du jour dans la ligne de tête du journal */
+const td = $("#today");
+if (td) { const s = new Date().toLocaleDateString("fr-FR", {weekday: "long", day: "numeric", month: "long", year: "numeric"}); td.textContent = s.charAt(0).toUpperCase() + s.slice(1); }
+/* animations : filets qui se tracent, photos qui se dévoilent, chiffres qui défilent */
+if (!matchMedia("(prefers-reduced-motion: reduce)").matches && "IntersectionObserver" in window) {
   const compte = b => {
     const m = b.textContent.match(/^(\d+)(.*)$/s);
     if (!m || +m[1] === 0) return;
-    const fin = +m[1], suite = m[2], t0 = performance.now(), d = 1200;
-    const pas = t => { const k = Math.min(1, (t - t0) / d), e = 1 - Math.pow(1 - k, 3); b.textContent = Math.round(fin * e) + suite; if (k < 1) requestAnimationFrame(pas); };
-    b.textContent = "0" + suite; requestAnimationFrame(pas);
-    setTimeout(() => { b.textContent = fin + suite; }, d + 150);
+    const fin = +m[1], suite = m[2], t0 = performance.now(), d = 1100;
+    const pas = t => { const k = Math.min(1, (t - t0) / d); b.textContent = Math.round(fin * (1 - Math.pow(1 - k, 3))) + suite; if (k < 1) requestAnimationFrame(pas); };
+    requestAnimationFrame(pas);
   };
   const io = new IntersectionObserver(es => es.forEach(e => {
     if (!e.isIntersecting) return;
-    const t = e.target; t.classList.add("in"); io.unobserve(t);
-    setTimeout(() => { t.classList.remove("reveal", "in"); t.style.transitionDelay = ""; }, 900 + (parseInt(t.style.transitionDelay) || 0));
-    const b = t.matches(".num") && t.querySelector("b"); if (b) compte(b);
-  }), {rootMargin: "0px 0px -8% 0px", threshold: .12});
-  els.forEach(el => {
-    if (el.closest(".hero")) return;
-    const meme = c => c.tagName === el.tagName && c.className === el.className;
-    const i = Math.max(0, [...el.parentElement.children].filter(meme).indexOf(el));
-    el.classList.add("reveal"); el.style.transitionDelay = Math.min(i, 5) * 90 + "ms";
-    io.observe(el);
-  });
+    e.target.classList.add("vu"); io.unobserve(e.target);
+    if (e.target.matches(".num b")) compte(e.target);
+  }), {rootMargin: "0px 0px -10% 0px", threshold: .15});
+  document.querySelectorAll(".band .label, .ph, .photo-band img, .num b, .steps, .cards, .breves, .faq, .items").forEach(el => io.observe(el));
   document.documentElement.classList.add("anim");
+}
+/* barre compacte une fois la une dépassée */
+if (hd) {
+  const compact = () => hd.classList.toggle("scrolled", scrollY > 140);
+  addEventListener("scroll", compact, {passive: true}); compact();
 }
 return {CONFIG, $, esc, eur};
 })();
